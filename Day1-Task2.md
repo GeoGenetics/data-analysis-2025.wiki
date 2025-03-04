@@ -1,7 +1,7 @@
 ### A BASH script to map reads using Bowtie2
 
-> **Source**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day1/task2  
-> **Data**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/data/mapping  
+> **Source**: https://github.com/GeoGenetics/data-analysis-2025/tree/main/reproducible-data-analysis/day1/task2  
+> **Data**: https://github.com/GeoGenetics/data-analysis-2025/tree/main/reproducible-data-analysis/data/mapping  
 > **Environment**: day1
 
 
@@ -113,6 +113,6 @@ Are you comfortable with the concept of sorting a BAM file? Do you have any ques
 We can call this script as follows:
 
 ```
-cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day1/task2
+cd ~/course/wdir/data-analysis-2025/reproducible-data-analysis/day1/task2
 ./mapping-and-sorting.sh -r ../../data/mapping/sample1.fq.gz -i ../../data/mapping/SRS121011 -t 2
 ```

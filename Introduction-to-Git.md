@@ -217,8 +217,8 @@ Let's clone the course repository where we will find all the scripts, workflows 
 
 ```
 cd ~/course/wdir/
-git clone https://github.com/GeoGenetics/data-analysis-2024.git
-cd data-analysis-2024/reproducible-data-analysis
+git clone https://github.com/GeoGenetics/data-analysis-2025.git
+cd data-analysis-2025/reproducible-data-analysis
 ```
 
 The folder should have the following structure:

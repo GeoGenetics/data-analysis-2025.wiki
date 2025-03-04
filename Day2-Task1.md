@@ -1,7 +1,7 @@
 ## Writing a Simple Snakemake Workflow.
 
-> **Source**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day2/task1  
-> **Data**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day2/task/data  
+> **Source**: https://github.com/GeoGenetics/data-analysis-2025/tree/main/reproducible-data-analysis/day2/task1  
+> **Data**: https://github.com/GeoGenetics/data-analysis-2025/tree/main/reproducible-data-analysis/day2/task/data  
 > **Environment**: day2
 
 
@@ -26,7 +26,7 @@ To run this workflow, let's follow this steps:
 
 1. Move to the folder and activate the `day2` environment
     ```bash
-    cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day2/task1
+    cd ~/course/wdir/data-analysis-2025/reproducible-data-analysis/day2/task1
     conda activate day2
     ```
 2. Create a folder in our `HOME` with the name `my_first_wf`
@@ -126,7 +126,7 @@ When you run this workflow, Snakemake will automatically determine the correct o
 To run this workflow with different input files or parameter values, you can specify them on the command line using the `--config` option. For example, to run the workflow with a different value for `parameter1`, you could run:
 
 ```bash
-cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day2/task1
+cd ~/course/wdir/data-analysis-2025/reproducible-data-analysis/day2/task1
 snakemake -c 1 --config parameter1=10
 ```
 

@@ -1,7 +1,7 @@
 ### A simple BASH script to count words and characters
 
-> **Source**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day1/task1  
-> **Data**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/data/count  
+> **Source**: https://github.com/GeoGenetics/data-analysis-2025/tree/main/reproducible-data-analysis/day1/task1  
+> **Data**: https://github.com/GeoGenetics/data-analysis-2025/tree/main/reproducible-data-analysis/data/count  
 > **Environment**: day1
 
 This Bash script takes an input file as a command-line argument, counts the number of words and characters in the file, and outputs the results to the console. If the input file does not exist, is empty, or there is an error while counting the words and characters, the script displays an appropriate error message to the user. 
@@ -123,7 +123,7 @@ printf 'File: %s; Word count: %s; Character count: %s\n' "${INPUT_FILE}" "${word
 First we will move into the folder where the script is located:
 
 ```bash
-cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day1/task1
+cd ~/course/wdir/data-analysis-2025/reproducible-data-analysis/day1/task1
 ```
 
 and activate the conda environment:

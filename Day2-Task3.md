@@ -1,7 +1,7 @@
 ## A workflow to map reads using Bowtie2
 
-> **Source**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day2/task3  
-> **Data**: https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/data/mapping  
+> **Source**: https://github.com/GeoGenetics/data-analysis-2025/tree/main/reproducible-data-analysis/day2/task3  
+> **Data**: https://github.com/GeoGenetics/data-analysis-2025/tree/main/reproducible-data-analysis/data/mapping  
 > **Environment**: day2
 
 This is a the Snakemake version of script we did in [Day1-Task2](Day1-Task2) that runs Bowtie2 to map reads, sorts the resulting BAM file with Samtools, and cleans up intermediate files. 
@@ -12,7 +12,7 @@ We will start with a simple workflow that maps reads to a reference genome, and 
 
 This workflow uses Snakemake to map reads with Bowtie2 and sort the resulting BAM files with Samtools. The workflow takes as input a list of sample names and the path to the Bowtie2 index file. For each sample, it maps the reads to the reference genome and generates a sorted BAM file as output.
 
-Let's take a closer look at the workflow defined in the [Snakemake](https://github.com/GeoGenetics/data-analysis-2024/tree/main/reproducible-data-analysis/day2/task3/Snakefile) file.
+Let's take a closer look at the workflow defined in the [Snakemake](https://github.com/GeoGenetics/data-analysis-2025/tree/main/reproducible-data-analysis/day2/task3/Snakefile) file.
 
 
 The first step in defining the workflow is to specify the input and output files. In this case, the input is a list of sample names and the path to the Bowtie2 index file:
@@ -80,7 +80,7 @@ Finally, the `shell` section provides the command to run the mapping and sorting
 To run the workflow, you can use the snakemake command with the -s option to specify the path to the Snakemake file:
 
 ```
-cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day2/task3
+cd ~/course/wdir/data-analysis-2025/reproducible-data-analysis/day2/task3
 snakemake -s Snakefile --profile profile --configfile config.yaml 
 ```
 
@@ -135,6 +135,6 @@ We have also added the `log` section to specify the log files for each step. Thi
 We can run the workflow using the same command as before:
 
 ```
-cd ~/course/wdir/data-analysis-2024/reproducible-data-analysis/day2/task3
+cd ~/course/wdir/data-analysis-2025/reproducible-data-analysis/day2/task3
 snakemake -s Snakefile-wrapper --profile profile --configfile config.yaml 
 ```
