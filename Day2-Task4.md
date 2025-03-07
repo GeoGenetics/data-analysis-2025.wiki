@@ -39,6 +39,12 @@ tracker.stop()
 To run the code:
 
 ```
+# First we will update the repo by pulling changes
+cd ~/course/wdir/data-analysis-2025/reproducible-data-analysis
+git pull
+```
+then we will go to:
+```
 cd ~/course/wdir/data-analysis-2025/reproducible-data-analysis/day2/task4
 python bad.py
 ```
